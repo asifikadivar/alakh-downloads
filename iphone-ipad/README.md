@@ -3,7 +3,7 @@
 **Coming to the App Store.** Until then:
 
 ### The easy way: from Safari
-Open **https://app.alakherp.com** in Safari, tap **Share** > **Add to Home Screen**. ALAKH then opens from its icon like an app.
+Open **https://app.alakherp.com** in Safari, tap **Share** > **Add to Home Screen**. AlakhERP then opens from its icon like an app.
 
 ### The app file (for sideloading)
 **Download:** [ALAKH-iphone-ipad-unsigned.ipa](https://github.com/asifikadivar/alakh-downloads/releases/latest/download/ALAKH-iphone-ipad-unsigned.ipa) (one app for iPhone and iPad)
